@@ -1,0 +1,6 @@
+*.log
+*.bak*
+*.backup*
+__pycache__/
+*.pyc
+ds4_mobile_stats.txt
